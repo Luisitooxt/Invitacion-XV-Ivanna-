@@ -12,6 +12,11 @@
           <HeroSection />
           <CountdownSection />
           <MessageSection />
+          <FamilySection />
+          <LocationSection />
+          <ItinerarySection />
+          <DressCodeSection />
+          <GiftSection />
         </div>
       </Transition>
     </div>
@@ -23,6 +28,11 @@ import WelcomeScreen from './components/invitation/WelcomeScreen.vue'
 import HeroSection from './components/invitation/HeroSection.vue'
 import CountdownSection from './components/invitation/CountdownSection.vue'
 import MessageSection from './components/invitation/MessageSection.vue'
+import FamilySection from './components/invitation/FamilySection.vue'
+import LocationSection from './components/invitation/LocationSection.vue'
+import ItinerarySection from './components/invitation/ItinerarySection.vue'
+import DressCodeSection from './components/invitation/DressCodeSection.vue'
+import GiftSection from './components/invitation/GiftSection.vue'
 
 const isInvitationOpen = ref(false)
 
