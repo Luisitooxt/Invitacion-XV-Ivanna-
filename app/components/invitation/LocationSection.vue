@@ -42,19 +42,17 @@
 
           <p class="location-type">Ceremonia</p>
 
-          <h3>Nombre de la iglesia</h3>
+          <h3>Iglesia Nuestra Señora de Guadalupe</h3>
 
           <p class="location-time">
-            Horario pendiente
+            17:00 hrs
           </p>
 
           <p class="location-address">
-            Dirección pendiente por confirmar.
+            Jurica Campestre, Querétaro
           </p>
 
-          <button class="location-button disabled-button" disabled>
-            Mapa pendiente
-          </button>
+          <a class="location-button" href="https://maps.app.goo.gl/oB9rwhK2YaRJWg7Y6?g_st=iwb" target="_blank" rel="noopener noreferrer">Ver mapa</a>
         </article>
 
         <article
@@ -72,7 +70,7 @@
           <h3>Amare Jardín Boutique</h3>
 
           <p class="location-time">
-            A partir de las 18:00 hrs
+            A partir de las 18:30 hrs
           </p>
 
           <p class="location-address">
@@ -89,6 +87,10 @@
           </a>
         </article>
       </div>
+
+      <figure class="location-photo">
+        <img src="/images/ivanna/Ivanna08.webp" alt="Ivanna junto a una escultura" loading="lazy" />
+      </figure>
     </div>
   </section>
 </template>
@@ -101,10 +103,15 @@
   text-align: center;
 
   background:
-    radial-gradient(circle at top right, rgba(201, 164, 92, 0.18), transparent 34%),
-    radial-gradient(circle at bottom left, rgba(4, 107, 85, 0.13), transparent 38%),
-    linear-gradient(180deg, #fffdf7 0%, #f7f3ec 100%);
+    radial-gradient(circle at top right, rgba(201, 164, 92, 0.28), transparent 34%),
+    radial-gradient(circle at bottom left, rgba(12, 138, 106, 0.34), transparent 42%),
+    linear-gradient(155deg, #021f1a 0%, #046b55 48%, #022f28 100%);
 }
+
+.location-section::before,
+.location-section::after { content: ""; position: absolute; left: 0; right: 0; height: 72px; z-index: 2; pointer-events: none; }
+.location-section::before { top: 0; background: linear-gradient(180deg, #fffdf7, transparent); }
+.location-section::after { bottom: 0; background: linear-gradient(0deg, #f7f3ec, transparent); }
 
 .location-content {
   position: relative;
@@ -115,7 +122,7 @@
 
 .location-label {
   margin: 0;
-  color: var(--emerald);
+  color: var(--gold-soft);
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.22em;
@@ -124,7 +131,7 @@
 
 .location-title {
   margin: 28px 0 0;
-  color: var(--emerald);
+  color: var(--ivory);
   font-size: clamp(3.7rem, 16vw, 5.1rem);
   line-height: 0.9;
   text-shadow: 0 12px 30px rgba(4, 107, 85, 0.14);
@@ -320,6 +327,9 @@
   transform: none;
   box-shadow: 0 16px 38px rgba(4, 107, 85, 0.25);
 }
+
+.location-photo { position: relative; height: 340px; margin: 44px -24px -92px; overflow: hidden; mask-image: linear-gradient(180deg, transparent 0%, black 15%, black 85%, transparent 100%); }
+.location-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 70% center; }
 
 .location-glow {
   position: absolute;

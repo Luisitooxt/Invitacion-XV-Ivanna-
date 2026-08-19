@@ -77,11 +77,12 @@
         :enter="{ opacity: 1, y: 0, scale: 1, transition: { duration: 900, delay: 1280 } }"
         class="hero-photo-card"
       >
-        <div class="photo-placeholder">
-          <span class="photo-icon">✦</span>
-          <p>Fotografía de Ivanna</p>
-          <small>Próximamente</small>
-        </div>
+        <img
+          class="hero-photo"
+          src="/images/ivanna/Ivanna015.jpg.webp"
+          alt="Retrato principal de Ivanna por sus XV años"
+          fetchpriority="high"
+        />
       </div>
 
       <div
@@ -218,6 +219,7 @@
   height: 360px;
   margin: 32px auto 0;
   padding: 10px;
+  overflow: hidden;
   border-radius: 160px 160px 32px 32px;
   background:
     linear-gradient(135deg, rgba(201, 164, 92, 0.7), rgba(255, 253, 247, 0.7)),
@@ -237,43 +239,13 @@
   z-index: 2;
 }
 
-.photo-placeholder {
+.hero-photo {
   width: 100%;
   height: 100%;
   border-radius: 150px 150px 24px 24px;
-  background:
-    radial-gradient(circle at top, rgba(201, 164, 92, 0.24), transparent 34%),
-    radial-gradient(circle at bottom, rgba(4, 107, 85, 0.18), transparent 42%),
-    linear-gradient(180deg, #fffdf7, #ddefe8);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  color: var(--emerald);
-  text-align: center;
-  overflow: hidden;
-}
-
-.photo-icon {
-  font-size: 2.2rem;
-  color: var(--gold);
-  margin-bottom: 12px;
-  text-shadow: 0 0 18px rgba(201, 164, 92, 0.45);
-}
-
-.photo-placeholder p {
-  margin: 0;
-  font-family: "Playfair Display", serif;
-  font-size: 1.15rem;
-  color: var(--emerald);
-}
-
-.photo-placeholder small {
-  margin-top: 8px;
-  color: var(--text-soft);
-  font-size: 0.72rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  object-fit: cover;
+  object-position: 67% center;
+  filter: contrast(1.04);
 }
 
 .hero-message {

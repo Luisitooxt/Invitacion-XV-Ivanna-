@@ -56,21 +56,16 @@
             <span class="color-swatch green"></span>
             <p>Verde</p>
           </div>
-
-          <div class="color-row">
-            <span class="color-swatch ocher"></span>
-            <p>Ocre</p>
-          </div>
         </div>
 
         <div class="dress-warning">
           <span>!</span>
           <p>
-            Agradecemos evitar estos tonos, ya que han sido reservados
-            especialmente para la quinceañera y su Mamá.
+            Agradecemos evitar este tono, reservado especialmente para la quinceañera.
           </p>
         </div>
       </div>
+      <div class="dress-photo"><img src="/images/ivanna/Ivanna06.webp" alt="Ivanna luciendo el tono verde reservado" loading="lazy" /></div>
     </div>
   </section>
 </template>
@@ -83,10 +78,15 @@
   text-align: center;
 
   background:
-    radial-gradient(circle at top right, rgba(201, 164, 92, 0.18), transparent 34%),
-    radial-gradient(circle at bottom left, rgba(4, 107, 85, 0.13), transparent 38%),
-    linear-gradient(180deg, #fffdf7 0%, #f7f3ec 100%);
+    radial-gradient(circle at top right, rgba(201, 164, 92, 0.28), transparent 34%),
+    radial-gradient(circle at bottom left, rgba(12, 138, 106, 0.34), transparent 42%),
+    linear-gradient(155deg, #021f1a 0%, #046b55 48%, #022f28 100%);
 }
+
+.dress-section::before,
+.dress-section::after { content: ""; position: absolute; left: 0; right: 0; height: 72px; z-index: 2; pointer-events: none; }
+.dress-section::before { top: 0; background: linear-gradient(180deg, #fffdf7, transparent); }
+.dress-section::after { bottom: 0; background: linear-gradient(0deg, #f7f3ec, transparent); }
 
 .dress-content {
   position: relative;
@@ -97,7 +97,7 @@
 
 .dress-label {
   margin: 0;
-  color: var(--emerald);
+  color: var(--gold-soft);
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.22em;
@@ -106,7 +106,7 @@
 
 .dress-title {
   margin: 28px 0 0;
-  color: var(--emerald);
+  color: var(--ivory);
   font-size: clamp(3.2rem, 14vw, 4.7rem);
   line-height: 0.92;
   text-shadow: 0 12px 30px rgba(4, 107, 85, 0.14);
@@ -117,6 +117,8 @@
   margin: 42px auto 0;
   padding: 42px 24px;
   overflow: hidden;
+  background: rgba(255, 253, 247, 0.95);
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.32);
 }
 
 .dress-card::before {
@@ -254,6 +256,9 @@
   gap: 12px;
   text-align: left;
 }
+
+.dress-photo { height: 440px; margin: 38px -24px -92px; overflow: hidden; mask-image: linear-gradient(180deg, transparent 0%, black 14%, black 86%, transparent 100%); }
+.dress-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
 
 .dress-warning span {
   width: 26px;

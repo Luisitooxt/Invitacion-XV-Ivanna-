@@ -1,5 +1,12 @@
 <template>
   <section class="welcome-screen">
+    <img
+      class="welcome-photo"
+      src="/images/ivanna/Ivanna05.webp"
+      alt="Ivanna con su vestido verde"
+      fetchpriority="high"
+    />
+    <div class="welcome-photo-overlay"></div>
     <div class="welcome-glow glow-top"></div>
     <div class="welcome-glow glow-bottom"></div>
 
@@ -47,10 +54,27 @@
   justify-content: center;
   overflow: hidden;
 
+  background: #022f28;
+}
+
+.welcome-photo,
+.welcome-photo-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.welcome-photo {
+  object-fit: cover;
+  object-position: 52% center;
+  filter: saturate(0.78) contrast(1.05);
+}
+
+.welcome-photo-overlay {
   background:
-    radial-gradient(circle at top, rgba(201, 164, 92, 0.24), transparent 34%),
-    radial-gradient(circle at bottom, rgba(255, 253, 247, 0.16), transparent 36%),
-    linear-gradient(160deg, #022f28 0%, #046b55 48%, #021f1a 100%);
+    linear-gradient(180deg, rgba(2, 31, 26, 0.55), rgba(2, 47, 40, 0.82)),
+    radial-gradient(circle at 50% 36%, rgba(4, 107, 85, 0.18), transparent 48%);
 }
 
 .welcome-screen::before {
@@ -78,6 +102,12 @@
   max-width: 360px;
   text-align: center;
   color: white;
+  padding: 34px 22px;
+  border-radius: 28px;
+  background: rgba(2, 47, 40, 0.42);
+  border: 1px solid rgba(234, 216, 166, 0.26);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
 }
 
 .welcome-label {

@@ -66,12 +66,16 @@
       >
         Cada día falta menos para celebrar una noche inolvidable.
       </p>
+
+      <div class="countdown-photo" v-motion :initial="{ opacity: 0, scale: 0.96 }" :visible-once="{ opacity: 1, scale: 1, transition: { duration: 900 } }">
+        <img src="/images/ivanna/Ivanna015.jpg.webp" alt="Ivanna junto al número 15" loading="lazy" />
+      </div>
     </div>
   </section>
 </template>
 
 <script setup>
-const eventDate = new Date('2026-10-16T20:00:00')
+const eventDate = new Date('2026-10-16T17:00:00-06:00')
 
 const timeLeft = ref({
   days: '000',
@@ -138,9 +142,24 @@ onBeforeUnmount(() => {
   text-align: center;
 
   background:
-    radial-gradient(circle at top, rgba(4, 107, 85, 0.12), transparent 36%),
-    linear-gradient(180deg, #f7f3ec 0%, #fffdf7 100%);
+    radial-gradient(circle at 78% 10%, rgba(201, 164, 92, 0.24), transparent 34%),
+    radial-gradient(circle at 10% 80%, rgba(12, 138, 106, 0.32), transparent 40%),
+    linear-gradient(160deg, #021f1a 0%, #046b55 50%, #022f28 100%);
 }
+
+.countdown-section::before,
+.countdown-section::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 70px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.countdown-section::before { top: 0; background: linear-gradient(180deg, #f7f3ec, transparent); }
+.countdown-section::after { bottom: 0; background: linear-gradient(0deg, #fffdf7, transparent); }
 
 .countdown-content {
   position: relative;
@@ -151,7 +170,7 @@ onBeforeUnmount(() => {
 
 .countdown-label {
   margin: 0;
-  color: var(--emerald);
+  color: var(--gold-soft);
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.22em;
@@ -160,7 +179,7 @@ onBeforeUnmount(() => {
 
 .countdown-title {
   margin: 28px 0 0;
-  color: var(--gold);
+  color: var(--ivory);
   font-size: 2.4rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -169,6 +188,8 @@ onBeforeUnmount(() => {
 .countdown-card {
   margin: 34px auto 0;
   padding: 18px;
+  background: rgba(255, 253, 247, 0.94);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
 }
 
 .time-grid {
@@ -211,11 +232,33 @@ onBeforeUnmount(() => {
 .countdown-message {
   max-width: 300px;
   margin: 30px auto 0;
-  color: var(--text-soft);
+  color: rgba(255, 253, 247, 0.86);
   font-family: "Playfair Display", serif;
   font-size: 1.04rem;
   line-height: 1.7;
 }
+
+.countdown-photo {
+  position: relative;
+  height: 310px;
+  margin: 42px -24px -86px;
+  overflow: hidden;
+}
+
+.countdown-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 47, 40, 0.9) 0%,
+    transparent 9%,
+    transparent 91%,
+    rgba(2, 47, 40, 0.9) 100%
+  );
+}
+
+.countdown-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
 
 .countdown-glow {
   position: absolute;

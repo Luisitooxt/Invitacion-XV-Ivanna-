@@ -60,8 +60,10 @@
         :visible-once="{ opacity: 1, y: 0, transition: { duration: 800, delay: 500 } }"
         class="itinerary-note"
       >
-        Los horarios pueden ajustarse ligeramente durante el evento.
+        Hemos preparado cada momento con mucho cariño para ti.
       </p>
+
+      <div class="itinerary-photo"><img src="/images/ivanna/Ivanna07.webp" alt="Ivanna en el jardín" loading="lazy" /></div>
     </div>
   </section>
 </template>
@@ -69,34 +71,40 @@
 <script setup>
 const itinerary = [
   {
-    time: '18:00 hrs',
-    title: 'Recepción',
-    description: 'Bienvenida a familiares e invitados.',
+    time: '17:00 hrs',
+    title: 'Ceremonia religiosa',
+    description: 'Un momento de fe y gratitud.',
     icon: '✦'
   },
   {
-    time: '19:00 hrs',
-    title: 'Cena',
-    description: 'Momento para compartir y disfrutar juntos.',
+    time: '18:30 hrs',
+    title: 'Recepción',
+    description: 'Bienvenida a familiares e invitados.',
     icon: '❋'
   },
   {
-    time: '20:00 hrs',
-    title: 'Vals',
-    description: 'Un momento especial para Ivanna.',
+    time: '19:30 hrs',
+    title: 'Cena',
+    description: 'Momento para compartir y disfrutar juntos.',
     icon: '♡'
   },
   {
-    time: '21:00 hrs',
-    title: 'Brindis',
-    description: 'Palabras especiales para celebrar esta noche.',
+    time: '20:30 hrs',
+    title: 'Brindis · Vals · Sorpresa',
+    description: 'El momento más emotivo de la noche.',
     icon: '✧'
   },
   {
-    time: '22:00 hrs',
+    time: '21:30 hrs',
     title: 'Baile',
     description: 'La fiesta continúa con música y alegría.',
     icon: '✺'
+  },
+  {
+    time: '00:00 hrs',
+    title: 'Banda',
+    description: 'Celebramos juntos hasta la medianoche.',
+    icon: '♫'
   }
 ]
 </script>
@@ -248,6 +256,9 @@ const itinerary = [
   font-size: 1rem;
   line-height: 1.7;
 }
+
+.itinerary-photo { height: 460px; margin: 36px -24px -92px; overflow: hidden; mask-image: linear-gradient(180deg, transparent 0%, black 14%, black 86%, transparent 100%); }
+.itinerary-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 55% 65%; }
 
 .itinerary-glow {
   position: absolute;

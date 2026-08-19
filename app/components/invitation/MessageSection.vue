@@ -33,15 +33,24 @@
         </h2>
 
         <p class="message-text">
-          Hay momentos que se guardan para siempre en el corazón.
+          Hay recuerdos que se guardan para siempre en el corazón.
           Hoy quiero compartir contigo la alegría de celebrar mis XV años,
           rodeada de las personas que forman parte de mi vida y de mis sueños.
         </p>
 
         <p class="message-text">
-          Tu presencia hará que esta noche sea aún más especial e inolvidable.
+          Tu presencia hará que esta noche sea aún más especial.
         </p>
       </div>
+
+      <figure
+        v-motion
+        :initial="{ opacity: 0, y: 28 }"
+        :visible-once="{ opacity: 1, y: 0, transition: { duration: 900, delay: 420 } }"
+        class="message-photo"
+      >
+        <img src="/images/ivanna/Ivanna02.webp" alt="Ivanna en los jardines" loading="lazy" />
+      </figure>
     </div>
   </section>
 </template>
@@ -124,6 +133,20 @@
 .message-text + .message-text {
   margin-top: 20px;
   color: var(--text-dark);
+}
+
+.message-photo {
+  height: 470px;
+  margin: 38px -24px -90px;
+  overflow: hidden;
+  mask-image: linear-gradient(180deg, transparent 0%, black 14%, black 86%, transparent 100%);
+}
+
+.message-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 70%;
 }
 
 .message-glow {

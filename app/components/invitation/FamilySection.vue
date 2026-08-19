@@ -62,6 +62,10 @@
           <p class="family-name">Yessica Rodríguez Rodríguez</p>
         </div>
       </div>
+
+      <div class="family-photo">
+        <img src="/images/ivanna/Ivanna03.webp" alt="Ivanna celebrando sus quince años" loading="lazy" />
+      </div>
     </div>
   </section>
 </template>
@@ -210,6 +214,15 @@
   font-size: 1.18rem;
   line-height: 1.45;
 }
+
+.family-photo {
+  height: 440px;
+  margin: 40px -24px -90px;
+  overflow: hidden;
+  mask-image: linear-gradient(180deg, transparent 0%, black 13%, black 87%, transparent 100%);
+}
+
+.family-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 63%; }
 
 .family-glow {
   position: absolute;

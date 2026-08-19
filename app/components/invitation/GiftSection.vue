@@ -64,6 +64,7 @@
           Esta sección podrá actualizarse cuando Ivanna confirme las opciones oficiales.
         </p>
       </div>
+      <figure class="gift-photo"><img src="/images/ivanna/Ivanna04.webp" alt="Retrato alegre de Ivanna" loading="lazy" /></figure>
     </div>
   </section>
 </template>
@@ -225,6 +226,9 @@
   font-size: 0.82rem;
   line-height: 1.6;
 }
+
+.gift-photo { position: relative; height: 340px; margin: 40px -24px -92px; overflow: hidden; mask-image: linear-gradient(180deg, transparent 0%, black 14%, black 86%, transparent 100%); }
+.gift-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 62% center; }
 
 .gift-glow {
   position: absolute;
