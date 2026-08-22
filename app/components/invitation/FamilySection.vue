@@ -58,7 +58,7 @@
         <div class="family-block">
           <p class="family-heading">Mis padrinos</p>
 
-          <p class="family-name">José Rafael Mena</p>
+          <p class="family-name">José Rafael Mena Duarte</p>
           <p class="family-name">Yessica Rodríguez Rodríguez</p>
         </div>
       </div>

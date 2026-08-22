@@ -67,7 +67,7 @@
 
 .welcome-photo {
   object-fit: cover;
-  object-position: 52% center;
+  object-position: 54% center;
   filter: saturate(0.78) contrast(1.05);
 }
 

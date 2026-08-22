@@ -78,7 +78,7 @@
 const eventDate = new Date('2026-10-16T17:00:00-06:00')
 
 const timeLeft = ref({
-  days: '000',
+  days: '00',
   hours: '00',
   minutes: '00',
   seconds: '00'
@@ -96,7 +96,7 @@ const updateCountdown = () => {
 
   if (difference <= 0) {
     timeLeft.value = {
-      days: '000',
+      days: '00',
       hours: '00',
       minutes: '00',
       seconds: '00'
@@ -115,7 +115,7 @@ const updateCountdown = () => {
   const seconds = Math.floor((difference / 1000) % 60)
 
   timeLeft.value = {
-    days: formatNumber(days, 3),
+    days: formatNumber(days),
     hours: formatNumber(hours),
     minutes: formatNumber(minutes),
     seconds: formatNumber(seconds)
@@ -142,9 +142,9 @@ onBeforeUnmount(() => {
   text-align: center;
 
   background:
-    radial-gradient(circle at 78% 10%, rgba(201, 164, 92, 0.24), transparent 34%),
-    radial-gradient(circle at 10% 80%, rgba(12, 138, 106, 0.32), transparent 40%),
-    linear-gradient(160deg, #021f1a 0%, #046b55 50%, #022f28 100%);
+    radial-gradient(circle at 82% 12%, rgba(234, 216, 166, 0.42), transparent 34%),
+    radial-gradient(circle at 8% 76%, rgba(90, 137, 116, 0.22), transparent 42%),
+    linear-gradient(160deg, #dfe9e1 0%, #9fbcac 52%, #d5e4da 100%);
 }
 
 .countdown-section::before,
@@ -170,7 +170,7 @@ onBeforeUnmount(() => {
 
 .countdown-label {
   margin: 0;
-  color: var(--gold-soft);
+  color: var(--emerald);
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.22em;
@@ -179,7 +179,7 @@ onBeforeUnmount(() => {
 
 .countdown-title {
   margin: 28px 0 0;
-  color: var(--ivory);
+  color: var(--emerald-dark);
   font-size: 2.4rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -189,7 +189,7 @@ onBeforeUnmount(() => {
   margin: 34px auto 0;
   padding: 18px;
   background: rgba(255, 253, 247, 0.94);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+  box-shadow: 0 24px 60px rgba(38, 76, 63, 0.2);
 }
 
 .time-grid {
@@ -232,7 +232,7 @@ onBeforeUnmount(() => {
 .countdown-message {
   max-width: 300px;
   margin: 30px auto 0;
-  color: rgba(255, 253, 247, 0.86);
+  color: #315b4e;
   font-family: "Playfair Display", serif;
   font-size: 1.04rem;
   line-height: 1.7;
@@ -251,10 +251,10 @@ onBeforeUnmount(() => {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(2, 47, 40, 0.9) 0%,
-    transparent 9%,
-    transparent 91%,
-    rgba(2, 47, 40, 0.9) 100%
+    rgba(177, 202, 187, 0.92) 0%,
+    transparent 11%,
+    transparent 89%,
+    rgba(213, 228, 218, 0.94) 100%
   );
 }
 

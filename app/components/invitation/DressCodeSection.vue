@@ -49,6 +49,14 @@
           esta celebración tan especial.
         </p>
 
+        <div class="ladies-dresscode">
+          <span class="ladies-symbol">✦</span>
+          <div>
+            <p class="ladies-title">Damas</p>
+            <p class="ladies-detail">Vestido largo</p>
+          </div>
+        </div>
+
         <div class="reserved-colors">
           <p class="reserved-title">Colores reservados</p>
 
@@ -78,15 +86,10 @@
   text-align: center;
 
   background:
-    radial-gradient(circle at top right, rgba(201, 164, 92, 0.28), transparent 34%),
-    radial-gradient(circle at bottom left, rgba(12, 138, 106, 0.34), transparent 42%),
-    linear-gradient(155deg, #021f1a 0%, #046b55 48%, #022f28 100%);
+    radial-gradient(circle at top right, rgba(201, 164, 92, 0.16), transparent 36%),
+    radial-gradient(circle at bottom left, rgba(112, 151, 130, 0.18), transparent 42%),
+    linear-gradient(180deg, #fffdf7 0%, #e9f0e9 55%, #f7f3ec 100%);
 }
-
-.dress-section::before,
-.dress-section::after { content: ""; position: absolute; left: 0; right: 0; height: 72px; z-index: 2; pointer-events: none; }
-.dress-section::before { top: 0; background: linear-gradient(180deg, #fffdf7, transparent); }
-.dress-section::after { bottom: 0; background: linear-gradient(0deg, #f7f3ec, transparent); }
 
 .dress-content {
   position: relative;
@@ -97,7 +100,7 @@
 
 .dress-label {
   margin: 0;
-  color: var(--gold-soft);
+  color: var(--emerald);
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.22em;
@@ -106,7 +109,7 @@
 
 .dress-title {
   margin: 28px 0 0;
-  color: var(--ivory);
+  color: var(--emerald);
   font-size: clamp(3.2rem, 14vw, 4.7rem);
   line-height: 0.92;
   text-shadow: 0 12px 30px rgba(4, 107, 85, 0.14);
@@ -118,7 +121,7 @@
   padding: 42px 24px;
   overflow: hidden;
   background: rgba(255, 253, 247, 0.95);
-  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.32);
+  box-shadow: 0 26px 70px rgba(2, 47, 40, 0.12);
 }
 
 .dress-card::before {
@@ -186,6 +189,44 @@
   font-family: "Playfair Display", serif;
   font-size: 1.04rem;
   line-height: 1.7;
+}
+
+.ladies-dresscode {
+  position: relative;
+  z-index: 2;
+  max-width: 250px;
+  margin: 28px auto 0;
+  padding: 16px 20px;
+  border: 1px solid rgba(201, 164, 92, 0.32);
+  border-radius: 22px;
+  background: linear-gradient(135deg, rgba(255, 253, 247, 0.86), rgba(243, 230, 200, 0.32));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-align: left;
+}
+
+.ladies-symbol {
+  color: var(--gold);
+  font-size: 1rem;
+}
+
+.ladies-title {
+  margin: 0;
+  color: var(--emerald);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.ladies-detail {
+  margin: 4px 0 0;
+  color: var(--text-dark);
+  font-family: "Playfair Display", serif;
+  font-size: 1.18rem;
+  line-height: 1.2;
 }
 
 .reserved-colors {

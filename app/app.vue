@@ -17,6 +17,7 @@
           <ItinerarySection />
           <DressCodeSection />
           <GiftSection />
+          <ConfirmationSection />
         </div>
       </Transition>
     </div>
@@ -33,6 +34,7 @@ import LocationSection from './components/invitation/LocationSection.vue'
 import ItinerarySection from './components/invitation/ItinerarySection.vue'
 import DressCodeSection from './components/invitation/DressCodeSection.vue'
 import GiftSection from './components/invitation/GiftSection.vue'
+import ConfirmationSection from './components/invitation/ConfirmationSection.vue'
 
 const isInvitationOpen = ref(false)
 

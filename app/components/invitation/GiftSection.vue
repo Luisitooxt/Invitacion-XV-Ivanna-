@@ -39,7 +39,7 @@
 
         <p class="gift-message">
           Tu presencia es mi mejor regalo, pero si deseas obsequiarme
-          algo, te compartimos algunas opciones.
+          algo, puedes hacerlo mediante lluvia de sobres.
         </p>
 
         <div class="gift-options">
@@ -51,18 +51,7 @@
             </div>
           </div>
 
-          <div class="gift-option muted-option">
-            <div class="gift-icon">✧</div>
-            <div>
-              <h3>Mesa de regalos</h3>
-              <p>Información pendiente por confirmar.</p>
-            </div>
-          </div>
         </div>
-
-        <p class="gift-note">
-          Esta sección podrá actualizarse cuando Ivanna confirme las opciones oficiales.
-        </p>
       </div>
       <figure class="gift-photo"><img src="/images/ivanna/Ivanna04.webp" alt="Retrato alegre de Ivanna" loading="lazy" /></figure>
     </div>
@@ -211,20 +200,6 @@
   color: var(--text-soft);
   font-size: 0.84rem;
   line-height: 1.45;
-}
-
-.muted-option {
-  opacity: 0.72;
-}
-
-.gift-note {
-  position: relative;
-  z-index: 2;
-  margin: 28px auto 0;
-  max-width: 280px;
-  color: var(--text-soft);
-  font-size: 0.82rem;
-  line-height: 1.6;
 }
 
 .gift-photo { position: relative; height: 340px; margin: 40px -24px -92px; overflow: hidden; mask-image: linear-gradient(180deg, transparent 0%, black 14%, black 86%, transparent 100%); }

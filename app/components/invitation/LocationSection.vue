@@ -103,15 +103,10 @@
   text-align: center;
 
   background:
-    radial-gradient(circle at top right, rgba(201, 164, 92, 0.28), transparent 34%),
-    radial-gradient(circle at bottom left, rgba(12, 138, 106, 0.34), transparent 42%),
-    linear-gradient(155deg, #021f1a 0%, #046b55 48%, #022f28 100%);
+    radial-gradient(circle at top right, rgba(201, 164, 92, 0.16), transparent 36%),
+    radial-gradient(circle at bottom left, rgba(112, 151, 130, 0.18), transparent 42%),
+    linear-gradient(180deg, #fffdf7 0%, #e9f0e9 55%, #f7f3ec 100%);
 }
-
-.location-section::before,
-.location-section::after { content: ""; position: absolute; left: 0; right: 0; height: 72px; z-index: 2; pointer-events: none; }
-.location-section::before { top: 0; background: linear-gradient(180deg, #fffdf7, transparent); }
-.location-section::after { bottom: 0; background: linear-gradient(0deg, #f7f3ec, transparent); }
 
 .location-content {
   position: relative;
@@ -122,7 +117,7 @@
 
 .location-label {
   margin: 0;
-  color: var(--gold-soft);
+  color: var(--emerald);
   font-size: 0.7rem;
   font-weight: 800;
   letter-spacing: 0.22em;
@@ -131,7 +126,7 @@
 
 .location-title {
   margin: 28px 0 0;
-  color: var(--ivory);
+  color: var(--emerald);
   font-size: clamp(3.7rem, 16vw, 5.1rem);
   line-height: 0.9;
   text-shadow: 0 12px 30px rgba(4, 107, 85, 0.14);
@@ -154,7 +149,7 @@
     linear-gradient(180deg, rgba(255, 253, 247, 0.86), rgba(221, 239, 232, 0.32));
   border: 1px solid rgba(201, 164, 92, 0.36);
   box-shadow:
-    0 24px 65px rgba(2, 47, 40, 0.13),
+    0 24px 65px rgba(2, 47, 40, 0.1),
     0 0 0 1px rgba(255, 253, 247, 0.65) inset;
 }
 
@@ -328,7 +323,7 @@
   box-shadow: 0 16px 38px rgba(4, 107, 85, 0.25);
 }
 
-.location-photo { position: relative; height: 340px; margin: 44px -24px -92px; overflow: hidden; mask-image: linear-gradient(180deg, transparent 0%, black 15%, black 85%, transparent 100%); }
+.location-photo { position: relative; height: 340px; margin: 44px -24px -92px; overflow: hidden; mask-image: linear-gradient(180deg, transparent 0%, black 10%, black 92%, transparent 100%); }
 .location-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 70% center; }
 
 .location-glow {

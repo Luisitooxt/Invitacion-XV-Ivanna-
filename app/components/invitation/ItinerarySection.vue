@@ -60,7 +60,11 @@
         :visible-once="{ opacity: 1, y: 0, transition: { duration: 800, delay: 500 } }"
         class="itinerary-note"
       >
-        Hemos preparado cada momento con mucho cariño para ti.
+        <span class="itinerary-note-icon">✦</span>
+        <span>
+          Los horarios son aproximados y podrán ajustarse de acuerdo con el desarrollo
+          del evento.
+        </span>
       </p>
 
       <div class="itinerary-photo"><img src="/images/ivanna/Ivanna07.webp" alt="Ivanna en el jardín" loading="lazy" /></div>
@@ -251,10 +255,22 @@ const itinerary = [
 .itinerary-note {
   max-width: 300px;
   margin: 30px auto 0;
-  color: var(--text-soft);
+  padding: 18px 20px;
+  color: #49675f;
   font-family: "Playfair Display", serif;
-  font-size: 1rem;
-  line-height: 1.7;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  border: 1px solid rgba(201, 164, 92, 0.3);
+  border-radius: 22px;
+  background: rgba(255, 253, 247, 0.72);
+  box-shadow: 0 14px 34px rgba(2, 47, 40, 0.07);
+}
+
+.itinerary-note-icon {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--gold);
+  font-size: 0.9rem;
 }
 
 .itinerary-photo { height: 460px; margin: 36px -24px -92px; overflow: hidden; mask-image: linear-gradient(180deg, transparent 0%, black 14%, black 86%, transparent 100%); }
