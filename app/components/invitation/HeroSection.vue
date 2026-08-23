@@ -79,7 +79,7 @@
       >
         <img
           class="hero-photo"
-          src="/images/ivanna/Ivanna001.jpg"
+          src="/images/ivanna/Ivanna002.jpg"
           alt="Retrato principal de Ivanna por sus XV años"
           fetchpriority="high"
         />

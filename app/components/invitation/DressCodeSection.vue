@@ -73,7 +73,7 @@
           </p>
         </div>
       </div>
-      <div class="dress-photo"><img src="/images/ivanna/Ivanna06.webp" alt="Ivanna luciendo el tono verde reservado" loading="lazy" /></div>
+      <div class="dress-photo"><img src="/images/ivanna/Ivanna003-optimized.jpg" alt="Retrato elegante de Ivanna" loading="lazy" /></div>
     </div>
   </section>
 </template>

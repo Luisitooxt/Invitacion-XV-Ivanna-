@@ -19,19 +19,40 @@
 
       <p class="confirmation-message">
         Será un honor compartir contigo esta noche tan especial.
-        Confirma tu asistencia por WhatsApp y escribe tu nombre en el mensaje.
+        Elige el tipo de confirmación que corresponde a tu invitación.
       </p>
 
-      <a
-        class="confirmation-button"
-        :href="whatsAppUrl"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Confirmar asistencia por WhatsApp"
-      >
-        <span class="whatsapp-icon" aria-hidden="true">♡</span>
-        <span>Confirmar asistencia</span>
-      </a>
+      <div class="confirmation-options">
+        <div class="confirmation-option">
+          <p class="option-type">Confirmación familiar</p>
+          <p class="option-description">Para familias o invitaciones con acompañantes.</p>
+          <a
+            class="confirmation-button"
+            :href="familyWhatsAppUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Confirmar asistencia familiar por WhatsApp"
+          >
+            <span class="whatsapp-icon" aria-hidden="true">♡</span>
+            <span>Confirmación familiar</span>
+          </a>
+        </div>
+
+        <div class="confirmation-option individual-option">
+          <p class="option-type">Confirmación individual</p>
+          <p class="option-description">Para amigos e invitados que asistirán individualmente.</p>
+          <a
+            class="confirmation-button individual-button"
+            :href="individualWhatsAppUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Confirmar asistencia individual por WhatsApp"
+          >
+            <span class="whatsapp-icon" aria-hidden="true">♡</span>
+            <span>Confirmación individual</span>
+          </a>
+        </div>
+      </div>
 
       <p class="confirmation-date">16 · octubre · 2026</p>
     </div>
@@ -39,13 +60,24 @@
 </template>
 
 <script setup>
-const confirmationMessage = `Hola, con mucha alegría deseo confirmar mi asistencia a los XV años de Ivanna Gisselle.
+const whatsAppNumber = '5214424518038'
+
+const familyConfirmationMessage = `Hola, con mucha alegría deseo confirmar la asistencia de mi familia a los XV años de Ivanna Gisselle.
+
+Mi nombre es: __________
+
+Número de acompañantes: __________
+
+Gracias por permitirnos ser parte de esta noche tan especial.`
+
+const individualConfirmationMessage = `Hola, con mucha alegría deseo confirmar mi asistencia a los XV años de Ivanna Gisselle.
 
 Mi nombre es: __________
 
 Gracias por permitirme ser parte de esta noche tan especial.`
 
-const whatsAppUrl = `https://wa.me/5213316006296?text=${encodeURIComponent(confirmationMessage)}`
+const familyWhatsAppUrl = `https://wa.me/${whatsAppNumber}?text=${encodeURIComponent(familyConfirmationMessage)}`
+const individualWhatsAppUrl = `https://wa.me/${whatsAppNumber}?text=${encodeURIComponent(individualConfirmationMessage)}`
 </script>
 
 <style scoped>
@@ -144,6 +176,44 @@ const whatsAppUrl = `https://wa.me/5213316006296?text=${encodeURIComponent(confi
   line-height: 1.7;
 }
 
+.confirmation-options {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.confirmation-option {
+  padding: 22px 16px 18px;
+  border: 1px solid rgba(201, 164, 92, 0.3);
+  border-radius: 24px;
+  background: rgba(255, 253, 247, 0.68);
+  box-shadow: 0 14px 32px rgba(2, 47, 40, 0.07);
+}
+
+.individual-option {
+  background: rgba(232, 240, 233, 0.68);
+  border-color: rgba(4, 107, 85, 0.2);
+}
+
+.option-type {
+  margin: 0;
+  color: var(--emerald);
+  font-family: "Playfair Display", serif;
+  font-size: 1.18rem;
+  font-weight: 600;
+}
+
+.option-description {
+  max-width: 245px;
+  margin: 8px auto 0;
+  color: var(--text-soft);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
 .confirmation-button {
   position: relative;
   z-index: 2;
@@ -152,13 +222,13 @@ const whatsAppUrl = `https://wa.me/5213316006296?text=${encodeURIComponent(confi
   justify-content: center;
   gap: 11px;
   width: min(100%, 286px);
-  margin-top: 32px;
-  padding: 16px 20px;
+  margin-top: 18px;
+  padding: 14px 16px;
   border: 1px solid rgba(201, 164, 92, 0.72);
   border-radius: 999px;
   background: linear-gradient(135deg, var(--emerald), var(--emerald-dark));
   color: #fffdf7;
-  font-size: 0.78rem;
+  font-size: 0.68rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -166,6 +236,14 @@ const whatsAppUrl = `https://wa.me/5213316006296?text=${encodeURIComponent(confi
     0 18px 42px rgba(4, 107, 85, 0.25),
     0 0 24px rgba(201, 164, 92, 0.14);
   transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+.individual-button {
+  background: linear-gradient(135deg, #b9924f, var(--gold-soft));
+  color: var(--emerald-dark);
+  box-shadow:
+    0 18px 42px rgba(201, 164, 92, 0.24),
+    0 0 24px rgba(4, 107, 85, 0.1);
 }
 
 .confirmation-button:hover {

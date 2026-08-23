@@ -81,34 +81,40 @@ const itinerary = [
     icon: '✦'
   },
   {
-    time: '18:30 hrs',
-    title: 'Recepción',
-    description: 'Bienvenida a familiares e invitados.',
+    time: '18:00 hrs',
+    title: 'Cóctel',
+    description: 'Un momento para brindar y dar la bienvenida.',
     icon: '❋'
   },
   {
-    time: '19:30 hrs',
+    time: '19:00 hrs',
     title: 'Cena',
     description: 'Momento para compartir y disfrutar juntos.',
     icon: '♡'
   },
   {
     time: '20:30 hrs',
-    title: 'Brindis · Vals · Sorpresa',
+    title: 'Vals',
     description: 'El momento más emotivo de la noche.',
     icon: '✧'
   },
   {
-    time: '21:30 hrs',
+    time: '21:00 hrs',
     title: 'Baile',
     description: 'La fiesta continúa con música y alegría.',
     icon: '✺'
   },
   {
-    time: '00:00 hrs',
+    time: '23:30 hrs',
     title: 'Banda',
-    description: 'Celebramos juntos hasta la medianoche.',
+    description: 'Música en vivo para seguir celebrando.',
     icon: '♫'
+  },
+  {
+    time: '01:00 hrs',
+    title: 'Tornafiesta',
+    description: 'El cierre perfecto para una noche inolvidable.',
+    icon: '✦'
   }
 ]
 </script>
