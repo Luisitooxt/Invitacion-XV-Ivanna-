@@ -38,8 +38,8 @@
         <span class="gift-symbol">✦</span>
 
         <p class="gift-message">
-          Tu presencia es mi mejor regalo, pero si deseas obsequiarme
-          algo, puedes hacerlo mediante lluvia de sobres.
+          Tu presencia es mi mejor regalo. Si deseas tener un detalle conmigo,
+          puedes elegirlo con toda libertad.
         </p>
 
         <div class="gift-options">
@@ -47,7 +47,7 @@
             <div class="gift-icon">♡</div>
             <div>
               <h3>Lluvia de sobres</h3>
-              <p>Opción disponible para el día del evento.</p>
+              <p>Una alternativa que estará disponible durante la celebración.</p>
             </div>
           </div>
 

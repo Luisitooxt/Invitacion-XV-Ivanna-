@@ -70,7 +70,7 @@
           <h3>Amare Jardín Boutique</h3>
 
           <p class="location-time">
-            A partir de las 18:30 hrs
+            A partir de las 18:00 hrs
           </p>
 
           <p class="location-address">
